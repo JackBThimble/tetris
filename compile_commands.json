@@ -1,0 +1,36 @@
+[
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/tetris_draw.c.o", "src/tetris_draw.c"],
+  "file": "src/tetris_draw.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/tetris_menu.c.o", "src/tetris_menu.c"],
+  "file": "src/tetris_menu.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/main.c.o", "src/main.c"],
+  "file": "src/main.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/high_scores.c.o", "src/high_scores.c"],
+  "file": "src/high_scores.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/tetris.c.o", "src/tetris.c"],
+  "file": "src/tetris.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/tetromino.c.o", "src/tetromino.c"],
+  "file": "src/tetromino.c"
+},
+{
+  "directory": "/home/jake/dev/tet",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-g", "-O0", "-Iinclude", "-DDEBUG", "-o", "build/.objs/tet/linux/x86_64/debug/src/config.c.o", "src/config.c"],
+  "file": "src/config.c"
+}]
